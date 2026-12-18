@@ -1,0 +1,19 @@
+# Python bytecode and test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Local environment settings
+.env
+.env.*
+!.env.example
